@@ -1,0 +1,51 @@
+﻿<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Открой тайны своей судьбы — Натальная карта</title>
+<meta name="description" content="Открой свою натальную карту и познакомься с языком звёзд.">
+<meta name="theme-color" content="#080b13"><meta property="og:title" content="Открой тайны своей судьбы"><meta property="og:description" content="Искусство читать звёзды"><meta property="og:type" content="website"><meta property="og:image" content="https://i58625703-rgb.github.io/dom-kino/zvezdy-v3/poster.jpg">
+<link rel="icon" href="favicon.svg"><style>
+*{box-sizing:border-box}html,body{height:100%;margin:0;background:#080b13;color:#faf6ed}body{font-family:Arial,Helvetica,sans-serif;overflow:hidden}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #f3d09a;outline-offset:5px}
+.stage{position:relative;width:100%;height:100%;min-height:320px;overflow:hidden;background:#080b13}
+.film{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;background:#080b13}
+.ambient{position:absolute;inset:0;background:url(space.jpg) center/cover no-repeat;opacity:0;pointer-events:none;transition:opacity 1s}
+.stage.fallback .ambient{opacity:1}.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.24),transparent 30%,rgba(0,0,0,.03) 50%,rgba(5,8,15,.36));pointer-events:none;transition:background .8s}.stage.final .shade{background:linear-gradient(180deg,rgba(5,8,15,.14),rgba(7,10,17,.06) 20%,rgba(7,10,17,.16) 38%,rgba(5,8,15,.78) 90%,#080b13)}
+.header{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;justify-content:flex-end;align-items:center;padding:calc(18px + env(safe-area-inset-top)) 22px 18px}
+.top{border:1px solid rgba(235,211,167,.46);background:rgba(5,8,15,.27);color:#e8dec9;border-radius:2px;padding:12px 18px;font-size:12px;letter-spacing:.07em;backdrop-filter:blur(8px)}
+.top:hover{background:#e2c491;color:#19140d}.card{position:absolute;inset:auto 0 0;z-index:2;max-width:680px;margin:auto;padding:20px 24px calc(29px + env(safe-area-inset-bottom));text-align:center;visibility:hidden;opacity:0;transform:translateY(18px);transition:opacity 1.7s ease,transform 1.7s ease,visibility 1.7s}
+.final .card{visibility:visible;opacity:1;transform:translateY(0)}.eyebrow{display:flex;justify-content:center;align-items:center;gap:12px;color:#e3c28b;font-size:10px;font-weight:400;letter-spacing:.22em;text-transform:uppercase;margin:0 0 19px}.eyebrow::before,.eyebrow::after{content:"";height:1px;width:23px;background:#c8a772}
+h1{font:400 clamp(40px,10.5vw,75px)/.99 Georgia,'Times New Roman',serif;letter-spacing:-.043em;margin:0 0 22px;color:#f8f2e7;text-shadow:0 2px 45px #060911}h1 em{display:block;color:#e7c994;font-weight:400}
+.description{font-size:clamp(14px,3.8vw,18px);line-height:1.55;max-width:490px;margin:0 auto 26px;color:#eae5da;text-wrap:pretty}
+.cta{width:100%;max-width:440px;min-height:60px;padding:16px 18px;border:1px solid #e6ca94;border-radius:3px;background:linear-gradient(108deg,#f7dda9 0%,#d1a96b 100%);color:#1c1711;font-size:16px;font-weight:600;box-shadow:0 8px 40px rgba(181,141,72,.19);transition:transform .2s,box-shadow .3s}.cta:hover{transform:translateY(-2px);box-shadow:0 9px 48px rgba(213,169,85,.35)}.cta span{margin-left:7px}
+.replay{display:block;margin:20px auto 0;color:#e1caa3;border:0;background:transparent;font-size:13px;padding:8px 15px}.replay:hover{color:white}
+.progress{position:absolute;bottom:calc(18px + env(safe-area-inset-bottom));left:24px;right:24px;height:2px;background:#ffffff20;z-index:2;transition:opacity .4s}.progress span{display:block;width:0;height:100%;background:#dfbf84}.final .progress{opacity:0}
+dialog{background:#111620;color:#f8f3e9;border:1px solid #a48a61;padding:28px;width:min(90vw,410px);border-radius:8px;box-shadow:0 30px 120px #000b}dialog::backdrop{background:#05080cbb;backdrop-filter:blur(9px)}dialog h2{font:30px Georgia,serif;margin:0 0 12px}dialog p{font-size:14px;line-height:1.55;color:#d6cdbd}dialog label{font-size:13px;display:block;margin:16px 0 6px}dialog input{width:100%;padding:12px;background:#1a2130;border:1px solid #676154;color:#fff;color-scheme:dark;border-radius:3px}dialog .cta{margin-top:20px}.close{position:absolute;right:12px;top:12px;border:0;background:transparent;color:#e0c99e;font-size:25px}.notice{font-size:12px!important;color:#aaa!important}.credit{position:absolute;bottom:4px;left:0;right:0;z-index:3;text-align:center;font-size:8px;color:#9897a1;text-decoration:none;visibility:hidden}.final .credit{visibility:visible}
+@media(min-width:700px){.film{object-fit:contain;filter:drop-shadow(0 0 70px #080b13)}.stage{background:radial-gradient(ellipse at 50% 40%,#172137,#080b13 70%)}.card{padding-bottom:43px}.header{padding-left:40px;padding-right:40px}.eyebrow{font-size:12px}.description{margin-bottom:26px}}
+@media(max-height:610px){.card{padding-top:10px;padding-bottom:15px}.eyebrow{margin-bottom:10px}h1{font-size:clamp(35px,8.5vw,55px);margin-bottom:12px}.description{font-size:13px;margin-bottom:16px}.cta{min-height:48px;padding:11px}.replay{margin-top:7px}.header{padding-top:9px}.top{padding:9px 13px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+</style></head>
+<body><main id="stage" class="stage">
+<video id="film" class="film" autoplay muted playsinline preload="auto" poster="poster.jpg" aria-label="Кинематографическое путешествие через звёзды и планеты"><source src="intro.mp4" type="video/mp4"></video>
+<div class="ambient" aria-hidden="true"></div><div class="shade" aria-hidden="true"></div>
+<header class="header"><button class="top" id="top">Пропустить заставку</button></header>
+<section class="card" id="card" aria-hidden="true">
+<p class="eyebrow">Искусство читать звёзды</p>
+<h1>Открой тайны <em>своей судьбы</em></h1>
+<p class="description">В момент твоего рождения небо сложилось в уникальный рисунок. Открой свою натальную карту и познакомься с языком звёзд.</p>
+<button class="cta" id="cta" tabindex="-1">Рассчитать натальную карту <span aria-hidden="true">✦</span></button>
+<button class="replay" id="replay" tabindex="-1">↻ &nbsp; Повторить заставку</button>
+</section>
+<div class="progress" aria-hidden="true"><span id="meter"></span></div>
+<a class="credit" href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener" title="Текстуры Solar System Scope, CC BY 4.0. 3D-визуализация.">Текстуры: Solar System Scope · CC BY 4.0</a>
+</main><dialog id="dialog"><form id="form"><button class="close" type="button" aria-label="Закрыть" id="close">×</button><h2>Натальная карта</h2><p>Укажи данные своего рождения.</p><label for="birth">Дата рождения</label><input id="birth" type="date" required><label for="time">Время рождения</label><input id="time" type="time"><label for="city">Место рождения</label><input id="city" placeholder="Город" required maxlength="100"><button class="cta" type="submit">Рассчитать</button><p class="notice" id="notice">Демонстрационная форма. Расчёт пока не подключён, данные никуда не отправляются.</p></form></dialog>
+<script>
+const film=document.getElementById('film'),stage=document.getElementById('stage'),card=document.getElementById('card'),topButton=document.getElementById('top'),meter=document.getElementById('meter'),cta=document.getElementById('cta'),replay=document.getElementById('replay'),dialog=document.getElementById('dialog');
+let final=false;const revealAt=25.95,loopAt=26.15;
+function reveal(skip=false){if(!final){final=true;stage.classList.add('final');card.setAttribute('aria-hidden','false');cta.tabIndex=0;replay.tabIndex=0;topButton.textContent='Натальная карта';}if(skip){if(film.readyState>0){film.currentTime=Math.min(loopAt,Math.max(0,film.duration-1));film.play().catch(()=>stage.classList.add('fallback'));}else stage.classList.add('fallback')}}
+function begin(){final=false;stage.classList.remove('final','fallback');card.setAttribute('aria-hidden','true');cta.tabIndex=-1;replay.tabIndex=-1;topButton.textContent='Пропустить заставку';film.currentTime=0;film.play().catch(()=>{stage.classList.add('fallback');reveal()})}
+film.addEventListener('timeupdate',()=>{meter.style.width=Math.min(100,film.currentTime/revealAt*100)+'%';if(film.currentTime>=revealAt&&!final)reveal()});
+film.addEventListener('ended',()=>{reveal();film.currentTime=Math.min(loopAt,film.duration-1);film.play().catch(()=>stage.classList.add('fallback'))});
+film.addEventListener('error',()=>{stage.classList.add('fallback');reveal()});topButton.onclick=()=>final?dialog.showModal():reveal(true);replay.onclick=begin;cta.onclick=()=>dialog.showModal();document.getElementById('close').onclick=()=>dialog.close();document.getElementById('form').onsubmit=e=>{e.preventDefault();document.getElementById('notice').textContent='Расчёт будет доступен после подключения сервиса натальных карт. Данные не отправлены.'};
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){stage.classList.add('fallback');film.pause();reveal()}else film.play().catch(()=>{stage.classList.add('fallback');reveal()});
+</script></body></html>
+
