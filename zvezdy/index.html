@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090c1a"><meta name="description" content="интерактивная концепция астрологического сайта.">
+<meta property="og:title" content="Открой тайны своей судьбы"><meta property="og:description" content="Кинематографическое путешествие к звёздам."><meta property="og:type" content="website"><meta property="og:url" content="https://i58625703-rgb.github.io/dom-kino/zvezdy/"><meta property="og:image" content="https://i58625703-rgb.github.io/dom-kino/zvezdy/hero-mobile.webp">
+<title>Открой тайны своей судьбы</title><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="hero.webp?v=7" media="(min-width:701px), (orientation:landscape)">
+<link rel="preload" as="image" href="hero-mobile.webp?v=7" media="(max-width:700px) and (orientation:portrait)">
+<style>
+[hidden]{display:none!important}*{box-sizing:border-box} :root{color-scheme:dark;--gold:#e4c28a;--cream:#fff2de;--dark:#080a14} html,body{margin:0;min-height:100%;background:var(--dark);color:var(--cream);font-family:Arial,Helvetica,sans-serif} button,input{font:inherit} button{cursor:pointer} button:focus-visible,input:focus-visible{outline:2px solid #fff1be;outline-offset:5px} button{color:inherit} .stage{position:relative;min-height:100svh;min-height:640px;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;justify-content:center} .art{position:absolute;inset:0;z-index:-4;background:#0b0c1b url('hero.webp?v=7') center center/cover no-repeat;opacity:0;transform:scale(1.13);transition:opacity 1.8s ease,transform 6s cubic-bezier(.15,.55,.2,1)} .stage.ready .art{opacity:1;transform:scale(1.025)} .veil{position:absolute;inset:0;z-index:-2;opacity:0;background:linear-gradient(90deg,rgba(6,7,17,.92),rgba(7,8,18,.59) 38%,transparent 73%),linear-gradient(0deg,#070911 0%,transparent 20%,transparent 83%,#08091388 100%);transition:opacity 1.5s} .ready .veil{opacity:1} #cosmos{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;transition:opacity 1.3s}.ready #cosmos{opacity:.34}
+header{height:94px;position:absolute;inset:0 6.2% auto;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e0b87d2b;z-index:5} .brand{display:flex;gap:12px;align-items:center;font-family:Georgia,serif;font-size:26px;letter-spacing:.24em;text-decoration:none;color:var(--cream);font-weight:400}.mark{width:37px;height:37px;border:1px solid #d5aa68;border-radius:50%;display:grid;place-items:center;position:relative;font-size:23px;color:var(--gold)}.mark:after{content:"";position:absolute;inset:5px;border:1px solid #d5aa6877;border-radius:50%}.top-action{background:none;border:1px solid #ebc78a79;border-radius:2px;padding:13px 22px;letter-spacing:.035em;font-size:14px;transition:background .25s,border .25s}.top-action:hover{background:#e2bf8c18;border-color:#e2bf8c}
+.content{padding:125px 6.2% 110px;max-width:760px;width:61%;opacity:0;transform:translateY(25px);transition:opacity 1.15s ease .4s,transform 1.15s ease .4s;pointer-events:none}.ready .content{opacity:1;transform:none;pointer-events:auto}.eyebrow{display:flex;gap:12px;align-items:center;color:#e3c18d;font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:26px}.eyebrow:before{content:"";height:1px;width:30px;background:var(--gold)} h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(54px,7vw,107px);line-height:.98;letter-spacing:-.045em;font-weight:400;margin:0;text-wrap:balance;text-shadow:0 4px 45px #06071199} h1 em{color:var(--gold);font-weight:400;display:block;font-style:italic;line-height:1.04}.lead{max-width:420px;color:#c5c6cf;font-size:17px;line-height:1.65;margin:27px 0 34px}.cta{display:inline-flex;align-items:center;gap:22px;justify-content:center;background:linear-gradient(110deg,#f3d9a8,#c99856);border:1px solid #ffe6af;color:#1b1420;min-height:60px;padding:18px 26px;border-radius:2px;font-weight:600;box-shadow:0 0 36px #f0bf6f25;transition:transform .3s,box-shadow .3s}.cta:hover{transform:translateY(-3px);box-shadow:0 10px 40px #dca35b55}.cta .spark{font-size:23px;font-weight:400}.controls{position:absolute;bottom:32px;left:6.2%;right:6.2%;display:flex;align-items:center;justify-content:space-between;gap:18px;z-index:5}.intro-controls{display:flex;align-items:center;gap:20px}.linkbutton{border:none;background:none;padding:10px 0;color:#e7d2ab;font-size:14px;display:flex;align-items:center;gap:9px}.linkbutton:hover{color:white}.progress{width:clamp(48px,12vw,180px);height:1px;background:#d5b67938;overflow:hidden}.progress span{display:block;width:0;height:100%;background:#e8c78b;transition:width .1s linear}.caption{font-size:12px;letter-spacing:.12em;color:#e9ceb5aa;text-align:right}.intro-note{position:absolute;left:50%;bottom:16%;transform:translateX(-50%);text-align:center;white-space:nowrap;color:#e2c48e;letter-spacing:.28em;font-size:11px;transition:opacity .5s}.ready .intro-note{opacity:0}.stage:not(.ready) .top-action{opacity:.5}.stage:not(.ready) .caption{opacity:.55}
+dialog{background:#10131f;color:var(--cream);border:1px solid #bca16c80;border-radius:5px;max-width:460px;width:calc(100% - 32px);max-height:90dvh;overflow:auto;padding:35px;box-shadow:0 25px 100px #000b}dialog::backdrop{background:#03040bcc;backdrop-filter:blur(8px)}.close{position:absolute;right:16px;top:15px;background:transparent;border:0;color:var(--gold);font-size:25px;padding:5px 9px}dialog h2{font:400 32px/1.15 Georgia,serif;margin:10px 0 16px}dialog p{color:#c4c6cf;line-height:1.55;font-size:15px}form{display:grid;gap:15px;margin-top:24px} label{display:grid;gap:7px;color:#e4c28a;font-size:14px}input{width:100%;min-height:44px;background:#080b14;border:1px solid #a7987550;border-radius:2px;color:#fff4e2;padding:11px 12px}.formnote{font-size:13px;color:#b1b2c2;line-height:1.5}form .cta{width:100%}#success{display:none}
+@media(min-height:640px){.stage{min-height:100svh}}@media(max-width:850px){.content{width:70%;padding-left:6%}h1{font-size:clamp(50px,8vw,82px)}.art{background-position:64% center}.veil{background:linear-gradient(90deg,#080a15e6,#080a1590 36%,transparent 92%),linear-gradient(0deg,#080a15bb,transparent 30%)}}
+@media(max-width:600px){.stage{min-height:max(690px,100svh);justify-content:flex-end}.art{background-size:auto 78%;background-position:66% top;background-color:#080a15}.stage.ready .art{transform:scale(1.025)}.veil{background:linear-gradient(0deg,#080a15 7%,#080a15 19%,#080a15e8 34%,#080a1570 53%,transparent 77%,#080a1550 100%)}header{height:72px;left:22px;right:22px}.brand{font-size:21px;gap:9px}.mark{width:32px;height:32px;font-size:19px}.top-action{font-size:12px;padding:10px 12px}.content{width:100%;padding:0 24px 92px;max-width:none}.eyebrow{font-size:10px;letter-spacing:.14em;margin-bottom:16px}h1{font-size:clamp(43px,10.6vw,65px);line-height:1.02;max-width:450px;text-wrap:initial}.lead{font-size:15px;line-height:1.5;margin:16px 0 24px;max-width:350px}.cta{min-height:54px;padding:15px 19px;font-size:14px}.controls{left:24px;right:24px;bottom:18px;gap:10px}.intro-controls{gap:12px}.caption{font-size:10px;letter-spacing:.06em}.linkbutton{font-size:12px}.intro-note{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+.film{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%;z-index:-1;background:#080a14;opacity:1;transition:opacity 1.65s cubic-bezier(.25,.55,.3,1)}
+.filmshade{position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(0deg,#080910a8 0%,transparent 15%,transparent 90%,#08091060 100%);transition:opacity 1.2s}
+.stage.ready .film,.stage.ready .filmshade{opacity:0;pointer-events:none}.stage:not(.ready) header{opacity:0;pointer-events:none}header{transition:opacity 1s .1s}
+.stage:not(.ready) .controls{justify-content:flex-end}.stage:not(.ready) .intro-controls{background:#0709104a;backdrop-filter:blur(10px);padding:3px 14px;border:1px solid #e7d2ab30;border-radius:4px}
+.stage:not(.ready) .content{visibility:hidden}.ready .content{visibility:visible}
+@media(max-width:600px){.film{object-position:63% 50%}.stage:not(.ready) .controls{justify-content:center;bottom:24px}.stage:not(.ready) .intro-controls{padding:3px 12px}}
+
+@media(min-width:851px){
+.stage.ready .art{inset:0 -20% 0 20%;background-position:50% center;transform:scale(1.025);mask-image:linear-gradient(90deg,transparent 0%,black 19%)}
+.ready .veil{background:linear-gradient(90deg,#090a14 10%,#090a14f0 22%,#090a1490 40%,transparent 75%),linear-gradient(0deg,#080a14 0%,transparent 26%,transparent 83%,#08091388 100%)}
+}
+@media(min-width:601px) and (max-width:850px){.stage.ready .art{inset:0 -12% 0 12%;background-position:50% center;mask-image:linear-gradient(90deg,transparent 0%,black 15%)}}
+@media(max-width:600px){.art{background-position:50% top;background-size:auto 78%}.film{object-position:50% 50%}}
+
+/* Portrait-first mobile experience. The subject remains centred and the film has a genuine vertical edit. */
+@media(max-width:700px) and (orientation:portrait){
+  html,body{overflow-x:hidden}
+  .stage{min-height:100vh;min-height:100svh;justify-content:flex-end;padding-top:calc(65px + env(safe-area-inset-top,0px))}
+  .art,.stage.ready .art{inset:0;transform:none;mask-image:none;background-image:url('hero-mobile.webp?v=7');background-size:cover;background-position:center top}
+  .stage .film{object-fit:cover;object-position:50% 50%}
+  .stage.ready .veil{background:linear-gradient(180deg,#0709119c 0%,transparent 12%,transparent 26%,#080a1440 38%,#080a14b5 49%,#080a14ef 64%,#080a14 84%)}
+  .stage.ready #cosmos{opacity:.20}
+  header{top:env(safe-area-inset-top,0px);left:20px;right:20px;height:63px;gap:12px}
+  .brand{font-size:21px;letter-spacing:.2em;gap:8px;white-space:nowrap}
+  .mark{width:32px;height:32px;flex-shrink:0;font-size:19px}
+  .top-action{min-height:44px;padding:10px 12px;font-size:12px;white-space:nowrap}
+  .content{width:100%;max-width:450px;align-self:center;text-align:center;padding:0 clamp(19px,5.6vw,32px) calc(73px + env(safe-area-inset-bottom,0px));position:relative;z-index:1}
+  .eyebrow{justify-content:center;gap:8px;font-size:11px;letter-spacing:.15em;margin-bottom:12px}
+  .eyebrow:before{width:21px}
+  h1{font-size:clamp(35px,9.7vw,53px);line-height:1.04;letter-spacing:-.04em;text-wrap:balance;max-width:none}
+  h1 em{line-height:1.08;white-space:nowrap}
+  .lead{max-width:355px;margin:15px auto 19px;font-size:15px;line-height:1.48;color:#e0d9d4}
+  .cta{width:100%;max-width:390px;min-height:54px;padding:13px 15px;gap:11px;font-size:14px;justify-content:center}
+  .cta .spark{font-size:20px}
+  .controls,.stage:not(.ready) .controls{left:16px;right:16px;bottom:calc(12px + env(safe-area-inset-bottom,0px));justify-content:center}
+  .stage:not(.ready) .controls{bottom:calc(20px + env(safe-area-inset-bottom,0px))}
+  .intro-controls,.stage:not(.ready) .intro-controls{gap:13px}
+  .stage:not(.ready) .intro-controls{padding:0 12px;max-width:100%;background:#07091075}
+  .linkbutton{font-size:13px;min-height:44px;padding:8px 0;white-space:nowrap}
+  .progress{width:clamp(34px,14vw,76px)}
+  .filmshade{background:linear-gradient(0deg,#080910c4,transparent 16%,transparent 92%,#08091060)}
+  dialog{width:calc(100% - 24px);max-height:calc(100dvh - 24px);padding:26px 20px}
+  dialog .eyebrow{justify-content:flex-start}
+  dialog input{font-size:16px;min-width:0}
+  dialog .cta{max-width:none}
+}
+@media(max-width:700px) and (orientation:portrait) and (max-height:690px){
+  header{height:56px}
+  .content{padding-bottom:calc(61px + env(safe-area-inset-bottom,0px))}
+  .eyebrow{margin-bottom:9px}
+  h1{font-size:clamp(32px,9vw,43px)}
+  .lead{font-size:14px;line-height:1.42;margin:11px auto 14px}
+  .cta{min-height:49px}
+  .controls{bottom:calc(7px + env(safe-area-inset-bottom,0px))}
+}
+@media(max-width:700px) and (orientation:portrait) and (max-width:350px){
+  header{left:14px;right:14px;gap:8px}
+  .brand{font-size:19px;letter-spacing:.15em}
+  .mark{width:29px;height:29px}
+  .top-action{padding:8px 10px;font-size:11px}
+  h1{font-size:clamp(30px,9.5vw,36px)}
+  h1 em{white-space:normal}
+  .content{padding-left:16px;padding-right:16px}
+}
+
+@media(min-width:701px){.stage:not(.ready) .film{object-fit:contain;object-position:center;background:#03040b}}
+.stage.ready header .brand{min-width:36px}
+</style>
+</head>
+<body>
+<main class="stage" id="stage">
+ <div class="art" role="img" aria-label="Демонстрационный образ астролога на фоне золотого космического портала"></div>
+ <div class="veil"></div><video id="film" class="film" muted playsinline webkit-playsinline preload="auto" poster="poster.jpg" aria-label="Кинематографическое путешествие через космос"></video><div class="filmshade" aria-hidden="true"></div>
+ <header id="header" inert><a class="brand" href="#" aria-label="начало заставки" id="brand"><span class="mark">✦</span></a><button class="top-action" data-open>Натальная карта</button></header>
+ <section class="content" id="content" inert aria-hidden="true">
+ <div class="eyebrow">Искусство читать звёзды</div>
+ <h1>Открой тайны <em>своей судьбы</em></h1>
+ <p class="lead">В момент твоего рождения небо сложилось в уникальный рисунок. Открой свою натальную карту и познакомься с языком звёзд.</p>
+ <button class="cta" data-open>Рассчитать натальную карту <span class="spark" aria-hidden="true">✦</span></button>
+ </section>
+ 
+ <div class="controls"><div class="intro-controls"><button class="linkbutton" id="toggle" aria-label="Приостановить заставку">Ⅱ <span>Пауза</span></button><button class="linkbutton" id="skip">Пропустить</button><div class="progress" aria-hidden="true"><span id="bar"></span></div></div></div>
+</main>
+<dialog id="chart"><button class="close" id="close" aria-label="Закрыть">×</button><div id="formArea"><div class="eyebrow">Твоя история в звёздах</div><h2>Натальная карта</h2><p>Демонстрация формы для будущего сайта. Данные не отправляются, астрологический расчёт пока не подключён.</p><form id="form"><label>Дата рождения<input type="date" name="date" required></label><label>Время рождения<input type="time" name="time" required></label><label>Город рождения<input name="city" placeholder="Например, Мурманск" required autocomplete="off"></label><button class="cta" type="submit">Продолжить</button><div class="formnote">Это только прототип интерфейса.</div></form></div><div id="success" role="status"><h2>Данные заполнены</h2><p>В готовой версии здесь будет результат расчёта. В демонстрации данные не сохраняются и не передаются.</p><button class="cta" id="done">Закрыть</button></div></dialog>
+<script>
+const stage=document.getElementById('stage'),film=document.getElementById('film'),content=document.getElementById('content'),header=document.getElementById('header'),toggle=document.getElementById('toggle'),skip=document.getElementById('skip'),bar=document.getElementById('bar'),dialog=document.getElementById('chart');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;let ready=false;
+const portrait=matchMedia('(max-width:700px) and (orientation:portrait)');
+function selectFilm(){const src='intro.mp4';film.poster='poster.jpg';film.muted=true;film.playsInline=true;if(film.getAttribute('src')!==src){film.setAttribute('src',src);film.load()}}
+function finish(){if(ready)return;ready=true;film.pause();stage.classList.add('ready');header.inert=false;content.inert=false;content.removeAttribute('aria-hidden');toggle.innerHTML='↻ <span>Повторить заставку</span>';toggle.setAttribute('aria-label','Повторить заставку');skip.hidden=true;bar.parentElement.hidden=true}
+function start(){if(dialog.open)dialog.close();selectFilm();ready=false;stage.classList.remove('ready');header.inert=true;content.inert=true;content.setAttribute('aria-hidden','true');toggle.innerHTML='Ⅱ <span>Пауза</span>';toggle.setAttribute('aria-label','Приостановить заставку');skip.hidden=false;bar.parentElement.hidden=false;bar.style.width='0%';try{film.currentTime=0}catch(e){}const playing=film.play();if(playing)playing.catch(finish)}
+film.addEventListener('ended',finish);film.addEventListener('error',finish);film.addEventListener('timeupdate',()=>{if(film.duration)bar.style.width=100*film.currentTime/film.duration+'%'});
+film.addEventListener('pause',()=>{if(!ready){toggle.innerHTML='▶ <span>Продолжить</span>';toggle.setAttribute('aria-label','Продолжить заставку')}});
+film.addEventListener('play',()=>{if(!ready){toggle.innerHTML='Ⅱ <span>Пауза</span>';toggle.setAttribute('aria-label','Приостановить заставку')}});
+toggle.addEventListener('click',()=>{if(ready){start();return}if(film.paused)film.play().catch(finish);else film.pause()});
+skip.addEventListener('click',finish);document.getElementById('brand').addEventListener('click',e=>{e.preventDefault();start()});
+document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>{if(!ready)finish();document.getElementById('formArea').style.display='block';document.getElementById('success').style.display='none';dialog.showModal()});
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();e.target.reset();document.getElementById('formArea').style.display='none';document.getElementById('success').style.display='block'});document.getElementById('close').onclick=()=>dialog.close();document.getElementById('done').onclick=()=>dialog.close();
+
+if(reduce)finish();else start();
+</script>
+</body></html>
+
